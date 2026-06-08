@@ -22,17 +22,17 @@ from IPython.display import HTML, display
 # ============================================================
 DB_PATH    = "/kaggle/input/datasets/organizations/kaggle/reddit-comments-may-2015/database.sqlite"
 LIMIT      = 20000       # số comment mỗi nhãn
-VOCAB_SIZE = 10000       # Số từ phổ biến
-MAX_LEN    = 50          # Mỗi text lấy 50 từ kể từ từ đầu tiên
-EMBED_DIM  = 128         # Chuyển hoá sang vector 128 chiều
-HIDDEN_DIM = 256         # Bộ nhớ của LSTM
-NUM_LAYERS = 2           # Số tần của LSTM
-NUM_CLASSES= 4           # Số class dữ liệu
-DROPOUT    = 0.3         # Cắt giảm ngẫu nhiên nơ ron
-BATCH_SIZE = 64          # Số lượng dữ liệu mỗi lần học   
-NUM_EPOCHS = 7              
-LR         = 0.003       # phù hợp Adam
-SEED       = 42          # cố định seed random
+VOCAB_SIZE = 10000
+MAX_LEN    = 50
+EMBED_DIM  = 128
+HIDDEN_DIM = 256
+NUM_LAYERS = 2
+NUM_CLASSES= 4
+DROPOUT    = 0.3
+BATCH_SIZE = 64
+NUM_EPOCHS = 7
+LR         = 0.003
+SEED       = 42
 
 torch.manual_seed(SEED)
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
